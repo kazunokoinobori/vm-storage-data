@@ -1,0 +1,85 @@
+{
+ "timestamp": "2026-12-09T10:47:02+09:00",
+ "disks": {
+  "home": {
+   "mount": "/home/hatch",
+   "total_bytes": 161042399232,
+   "used_bytes": 52887916544,
+   "free_bytes": 108085555200,
+   "total_gb": 149.98,
+   "used_gb": 49.26,
+   "free_gb": 100.66,
+   "use_percent": 32.8
+  },
+  "tmp": {
+   "mount": "/tmp",
+   "total_bytes": 536870912,
+   "used_bytes": 398589952,
+   "free_bytes": 138280960,
+   "total_gb": 0.5,
+   "used_gb": 0.37,
+   "free_gb": 0.13,
+   "use_percent": 74.2
+  }
+ },
+ "workspace_top": [
+  {
+   "name": "clips",
+   "bytes": 15538555317,
+   "gb": 14.47
+  },
+  {
+   "name": "makefun",
+   "bytes": 12818585173,
+   "gb": 11.94
+  },
+  {
+   "name": "research",
+   "bytes": 11845069098,
+   "gb": 11.03
+  },
+  {
+   "name": "speciale",
+   "bytes": 10582163110,
+   "gb": 9.86
+  },
+  {
+   "name": "video_toolkit_20",
+   "bytes": 5738826821,
+   "gb": 5.34
+  },
+  {
+   "name": "tools",
+   "bytes": 5440621743,
+   "gb": 5.07
+  },
+  {
+   "name": "us_politics_channel",
+   "bytes": 3609483071,
+   "gb": 3.36
+  },
+  {
+   "name": ".hatch-browser",
+   "bytes": 1537805599,
+   "gb": 1.43
+  },
+  {
+   "name": "ts-spaces",
+   "bytes": 1009430757,
+   "gb": 0.94
+  },
+  {
+   "name": ".cache",
+   "bytes": 731820053,
+   "gb": 0.68
+  }
+ ],
+ "workspace_top_updated_at": "2026-12-09T10:47:02+09:00",
+ "workspace_top_stale": false,
+ "history": [
+  {
+   "t": "2026-12-09T10:47:02+09:00",
+   "free_bytes": 108085555200
+  }
+ ]
+}
