@@ -1,21 +1,21 @@
 {
- "timestamp": "2026-12-09T10:50:16+09:00",
+ "timestamp": "2026-12-09T10:51:26+09:00",
  "disks": {
   "home": {
    "mount": "/home/hatch",
    "total_bytes": 161042399232,
-   "used_bytes": 53037473792,
-   "free_bytes": 107936686080,
+   "used_bytes": 53118701568,
+   "free_bytes": 107855589376,
    "total_gb": 149.98,
-   "used_gb": 49.39,
-   "free_gb": 100.52,
-   "use_percent": 32.9
+   "used_gb": 49.47,
+   "free_gb": 100.45,
+   "use_percent": 33.0
   },
   "tmp": {
    "mount": "/tmp",
    "total_bytes": 536870912,
-   "used_bytes": 406724608,
-   "free_bytes": 130146304,
+   "used_bytes": 406761472,
+   "free_bytes": 130109440,
    "total_gb": 0.5,
    "used_gb": 0.38,
    "free_gb": 0.12,
@@ -84,6 +84,10 @@
   {
    "t": "2026-12-09T10:50:16+09:00",
    "free_bytes": 107936686080
+  },
+  {
+   "t": "2026-12-09T10:51:26+09:00",
+   "free_bytes": 107855589376
   }
  ]
 }
